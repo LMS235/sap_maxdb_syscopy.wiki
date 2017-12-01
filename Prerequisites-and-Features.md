@@ -3,7 +3,8 @@
 - ssh communication between source and target without password (authorized_keys(2)) for both sidadm
   via "ssh-keygen -t rsa -b 2048" and  ".ssh/authorized_keys2" (only source --> target)          
   => ssh sourceadm@sourcehost must work without PW                                              
-  => ssh targetadm@targethost must work without PW                                              
+  => ssh targetadm@targethost must work without PW
+  ![No password login](http://www.florian-lamml.de/images/syscopy_wiki_nopassword.png)                                              
 - the target database is large enough (automatic check)                                          
 - copy this script to the source host and set the execution right                                
 - xuser DEFAULT for ABAP/JAVA DB User (SAP<SID> or SAP<SID>DB) must be available                 
