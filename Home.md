@@ -1,4 +1,4 @@
-Welcome to the sap_maxdb_syscopy wiki!
+# Welcome to the sap_maxdb_syscopy wiki!
 
 With this script, a MaxDB system copy via pipe can be carried out completely automatically.
 Use at your own risk. No warranty or support!
