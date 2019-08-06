@@ -3,7 +3,7 @@
 With this script, a MaxDB system copy via pipe can be carried out completely automatically.
 Use at your own risk. No warranty or support!
 
-Download to Unix / Linux Server (tested on AIX 7.1, SLES 11 and SLES 12) and run `sap_maxdb_syscopy.sh` as `<sid>adm`.
+Download to Unix / Linux Server (tested on AIX 7.1, SLES 11, SLES 12 and SLES 15) and run `sap_maxdb_syscopy.sh` as `<sid>adm`.
 
 - Automatic checks at the beginning
 
